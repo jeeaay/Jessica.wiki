@@ -11,14 +11,14 @@
 
 ## 2. 系统安装
 
-查看： [系统安装]()
+查看： [系统安装](https://github.com/jeeaay/seocms/wiki/%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85)
 
 ## 3. 数据库处理
 
 使用专用工具处理  
-查看： [数据库处理]()
+查看： [数据库处理](https://github.com/jeeaay/seocms/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%84%E7%90%86)
 
 ## 4. 模板制作及标签
 
-查看： [模板制作及标签]()
+查看： [模板制作及标签](https://github.com/jeeaay/seocms/wiki/%E6%A8%A1%E6%9D%BF%E5%88%B6%E4%BD%9C%E5%8F%8A%E6%A0%87%E7%AD%BE)
 
