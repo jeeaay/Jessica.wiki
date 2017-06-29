@@ -16,7 +16,7 @@
 ## 3. 数据库处理
 
 使用专用工具处理  
-查看： [数据库处理](https://github.com/jeeaay/Jessica/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E5%A4%84%E7%90%86)
+查看： [数据库处理](https://github.com/ssssyouxi/cmstools.git)
 
 ## 4. 模板制作及标签
 
