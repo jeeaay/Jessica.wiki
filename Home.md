@@ -13,10 +13,10 @@
 
 查看： [系统安装](https://github.com/jeeaay/Jessica/wiki/%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85)
 
-## 3. 数据库处理
+## 3. 数据处理
 
 使用专用工具处理  
-查看： [数据库处理](https://github.com/ssssyouxi/cmstools.git)
+查看： [数据处理](https://github.com/jeeaay/Jessica/wiki/%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86)
 
 ## 4. 模板制作及标签
 
