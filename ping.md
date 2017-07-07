@@ -19,6 +19,9 @@
 ## 3. sitemapindex提交
 
 会自动提交当前域名下的sitemapindex，请确定该文件已经生成  
+
+>sitemap生成参考：[sitemap](https://github.com/jeeaay/Jessica/wiki/sitemap)
+
 提交的主要内容包含网站标题&网站首页，将使用当前域名初始化时配置的网站标题&当前域名的/作为首页  
 
 ***
