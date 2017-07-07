@@ -11,7 +11,9 @@
 
 ## 2. 系统安装
 
-查看： [系统安装](https://github.com/jeeaay/Jessica/wiki/%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85)
+升级方法：下载新版本后解压覆盖seo目录
+
+第一次使用，查看： [系统安装](https://github.com/jeeaay/Jessica/wiki/%E7%B3%BB%E7%BB%9F%E5%AE%89%E8%A3%85)
 
 ## 3. 数据处理
 
