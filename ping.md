@@ -10,8 +10,9 @@
 
 目前yandex不能提交(提示格式错误)，该问题正在研究中  
 
-其余搜索引擎并没有找到ping的入口，估计是没有提供，如果你有好的入口请发[Issues](https://github.com/jeeaay/Jessica/issues)给我 
-我会尽快加上   
+其余搜索引擎并没有找到ping的入口，估计是没有提供，如果你有发现好的入口请发[Issues](https://github.com/jeeaay/Jessica/issues)给我，我会尽快加上   
+
+> ping的自动提交入口一般是RPC2，不是sitemap提交入口
 
 另外google在国内服务器提交不了
 
