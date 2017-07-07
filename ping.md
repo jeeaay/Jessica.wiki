@@ -1,6 +1,13 @@
 ## 1. 访问  
 /?ping=密码 打开ping页面  
 
+注意：该功能需要php7.0-curl扩展，如果是按照之前的流程配置的服务器，没有安装这个扩展
+
+```bash
+# 安装php7.0-curl扩展
+apt install php7.0-curl
+```
+
 > 密码在网站目录下的`config.php`里可用找到  
 
 ***
